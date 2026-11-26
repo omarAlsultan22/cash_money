@@ -12,7 +12,7 @@ import '../../../utils/validate/password_validation.dart';
 import '../../../../../core/constants/app_spaces.dart';
 import '../../../utils/validate/email_validation.dart';
 import '../../../constants/auth_lables_texts.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 class SignUpLayout extends StatefulWidget {
@@ -205,7 +205,7 @@ class _SignUpLayoutState extends State<SignUpLayout> with AuthMixin<SignUpLayout
             ? () => _submitForm()
             : null,
         child: buildButtonContent(
-          text: 'REGISTER',
+            text: 'REGISTER',
             isLoading: widget.messageResult.isLoading
         ),
       ),

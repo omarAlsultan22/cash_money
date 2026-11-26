@@ -10,7 +10,7 @@ import 'package:cash_money/core/constants/app_sizes.dart';
 import '../../../utils/validate/password_validation.dart';
 import '../../../../../core/constants/app_spaces.dart';
 import '../../../utils/validate/email_validation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 class ChangeEmailAndPasswordLayout extends StatefulWidget {

@@ -1,5 +1,3 @@
-
-
 class UserModel {
   final String? userName;
 

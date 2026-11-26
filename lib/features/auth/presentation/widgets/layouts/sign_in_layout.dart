@@ -11,9 +11,9 @@ import '../../../../../core/constants/app_spaces.dart';
 import '../../../utils/validate/email_validation.dart';
 import '../../../constants/auth_lables_texts.dart';
 import '../../../../home/screens/home_screen.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../screens/sign_up_screen.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
 
 
 class SignInLayout extends StatefulWidget {

@@ -1,7 +1,7 @@
-import '../../../../fakes/mock_user_credential.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import '../../../../fakes/fake_cache_helper.dart';
+import '../../../../fakes/mock_user_credential.dart';
 import '../../../../fakes/fake_auth_repository.dart';
 import '../../../../fakes/fake_sign_up_repository.dart';
 import 'package:cash_money/features/auth/domain/use_cases/sign_up_use_case.dart';

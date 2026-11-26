@@ -4,9 +4,9 @@ import '../../../../core/presentation/widgets/states/loading_state.dart';
 import '../../../../core/di/service _locator.dart';
 import '../widgets/layouts/settings_layout.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import '../states/settings_state.dart';
 import '../cubits/settings_cubit.dart';
-import 'package:flutter/material.dart';
 
 
 class SettingsScreen extends StatelessWidget {

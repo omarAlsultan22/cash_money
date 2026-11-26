@@ -1,7 +1,7 @@
 import 'package:mocktail/mocktail.dart';
-import '../../../../fakes/mock_user_credential.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import '../../../../fakes/mock_user_credential.dart';
 import '../../../../fakes/fake_firestore_service.dart';
 import 'package:cash_money/core/constants/app_keys.dart';
 import 'package:cash_money/core/data/models/user_model.dart';

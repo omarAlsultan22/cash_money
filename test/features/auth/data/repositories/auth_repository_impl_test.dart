@@ -2,10 +2,10 @@ import 'package:cash_money/features/auth/data/repositories_impl/auth_repository_
 import 'package:cash_money/features/auth/domain/repositories/auth_repository.dart';
 import 'package:cash_money/core/errors/exceptions/base/app_exception.dart';
 import 'package:firebase_auth_mocks/firebase_auth_mocks.dart';
+import '../../../../fakes/mock_user_credential.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import '../../../../fakes/fake_auth_service.dart';
 import 'package:flutter_test/flutter_test.dart';
-import '../../../../fakes/mock_user_credential.dart';
 import 'package:mocktail/mocktail.dart';
 
 

@@ -1,7 +1,7 @@
 import 'package:mocktail/mocktail.dart';
-import '../../../../fakes/mock_user_credential.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import '../../../../fakes/mock_user_credential.dart';
 import '../../../../fakes/fake_auth_repository.dart';
 import 'package:firebase_auth_mocks/firebase_auth_mocks.dart';
 import 'package:cash_money/features/auth/domain/use_cases/change_email_and_password_use_case.dart';

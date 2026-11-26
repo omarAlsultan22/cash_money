@@ -1,6 +1,6 @@
-import 'package:cash_money/core/errors/mappers/exception_mapper.dart';
-import '../exceptions/unknown_app_exception.dart';
 import '../exceptions/base/app_exception.dart';
+import '../exceptions/unknown_app_exception.dart';
+import 'package:cash_money/core/errors/mappers/exception_mapper.dart';
 
 
 class ErrorHandler {

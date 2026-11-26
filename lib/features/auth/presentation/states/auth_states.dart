@@ -7,6 +7,6 @@ class AuthState {
   const AuthState({this.messageResult});
 
   factory AuthState.initial(){
-    return AuthState(messageResult: MessageResult());
+    return const AuthState(messageResult: MessageResult());
   }
 }
