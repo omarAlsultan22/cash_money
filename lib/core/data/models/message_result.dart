@@ -37,8 +37,9 @@ class MessageResult {
     required AppException error
   }){
     return MessageResult(
-        color: AppColors.errorRed,
-        message: error.message
+        error: error,
+        message: error.message,
+      color: AppColors.errorRed
     );
   }
 }
