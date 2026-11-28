@@ -76,7 +76,6 @@ mixin AuthMixin<T extends StatefulWidget> on State<T> {
     NavigatorWithDelay.build(link: link, context: context);
   }
 
-
   Widget buildButtonContent({
     required bool isLoading,
     required String text,
